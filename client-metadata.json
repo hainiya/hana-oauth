@@ -1,0 +1,13 @@
+{
+  "client_id": "https://hainiya.github.io/hana-oauth/client-metadata.json",
+  "client_name": "HanaAgent",
+  "client_uri": "https://openhanako.com",
+  "redirect_uris": [
+    "http://127.0.0.1:36060/api/mcp/oauth/callback",
+    "http://localhost:36060/api/mcp/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
